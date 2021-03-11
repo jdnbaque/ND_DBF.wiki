@@ -4,4 +4,4 @@ Here I answer questions I had in my journey of creating this git and the project
 
 ## Questions? There might be some answers...
 
-Github related questions and quick *how to's* [Wut in duh world is git, and how do I git git?]
+Github related questions and quick *how to's* [Wut in duh world is git, and how do I git git?](https://github.com/jdnbaque/ND_DBF/wiki/Github)
