@@ -1,0 +1,2 @@
+## The one-liner definition of git and Github.
+Git is (sort of) a protocol that allows a repository to be distributed amongst many users, collaboration, tracking changes, and raising issues. Github is the website that makes this process user-friendly(ish) with an emphasis on open-source, allowing anyone to clone a public repository and make changes as they please. 
