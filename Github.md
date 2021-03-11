@@ -1,8 +1,8 @@
 # Contents
-[Definition (loose)](Def "The one-liner definition of git and Github.")  
-[Setting things up](HowTo1 "Hot to get it")  
-[Getting Started](HowTo2 "Hot to use it")  
-[Beyond Getting Started(uploading and downloading updates)](Beyond "What's next?")
+[Definition (loose)](#Def "The one-liner definition of git and Github.")  
+[Setting things up](#HowTo1 "Hot to get it")  
+[Getting Started](#HowTo2 "Hot to use it")  
+[Beyond Getting Started(uploading and downloading updates)](#Beyond "What's next?")
 
 
 ## <a name="Def"></a>The one-liner definition of git and Github.
