@@ -1,12 +1,12 @@
 # Contents
-[Whatt's this all about?](#Def "The one-liner definition of git and Github.")  
+[What's this all about?](#Def "The one-liner definition of git and Github.")  
 [Setting things up](#HowTo1 "Hot to get it")  
 [Getting Started](#HowTo2 "Hot to use it")  
 [Beyond Getting Started(uploading and downloading updates)](#Beyond "What's next?")
 
 
 ## <a name="Def"></a>The one-liner definition of git and Github.
-Git is (sort of) a protocol that allows a repository (folder) to be distributed amongst many users. It is a great tool for collaboration, tracking changes of code, and keeping a history of these changes. Github is the website that makes the code-colab process user-friendly(ish) with an emphasis on open-source/licence concepts, allowing anyone to clone (download a copy of) a public repository and make changes (to their local coy) as they please; those changes can be suggested to the repo owner for improvements. One of the greatest things about git is the *commit* feature. Every time someone makes a commit, the state of the repository is saved, this allows you to roll back to an older version of the repo/code if things get a little messy. If you're not afraid to use the command line, you're going to have a good time.
+Git is (sort of) a protocol that allows a repository (folder) to be distributed amongst many users. It is a great tool for collaboration, tracking changes of code, and keeping a history of these changes. Github is the website that makes the code-colab process user-friendly(ish) with an emphasis on open-source/license concepts, allowing anyone to clone (download a copy of) a public repository and make changes (to their local coy) as they please; those changes can be suggested to the repo owner for improvements. One of the greatest things about git is the *commit* feature. Every time someone makes a commit, the state of the repository is saved, this allows you to roll back to an older version of the repo/code if things get a little messy. If you're not afraid to use the command line, you're going to have a good time.
 
 ## <a name="HowTo1"></a>How to get it
 Let's not forget that Google is our friend on this one but more importantly, [GitHub Docs](https://docs.github.com/en/github/getting-started-with-github/set-up-git) has some pretty neat content.  
